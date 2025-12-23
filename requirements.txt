@@ -1,0 +1,9 @@
+chainlit==1.0.400
+langchain==0.1.0
+langchain-community==0.0.10
+langchain-openai==0.0.5
+python-dotenv==1.0.0
+pypdf==3.17.4
+chromadb==0.4.22
+unstructured==0.13.4
+openai==1.12.0
